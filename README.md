@@ -15,3 +15,7 @@ Timer de intervalos para entrenamiento híbrido (HIIT, Tabata, EMOM, HYROX, fuer
 ## Usarlo
 
 Abrí `index.html` en el navegador. Para tenerlo online, activá GitHub Pages en Settings › Pages, con la rama `main` y la carpeta raíz.
+
+## Instalarlo en el móvil
+
+Con GitHub Pages activo, abrí el link en Safari, tocá Compartir › Añadir a pantalla de inicio. Aparece con su icono y se abre a pantalla completa, como una app.
