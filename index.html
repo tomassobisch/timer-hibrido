@@ -358,6 +358,51 @@ input,select,textarea{background:rgba(255,255,255,.04);border:1px solid var(--li
 #run.rot .rm{border-radius:0 28px 28px 0}#run.rot .dg{font-size:min(23vh,50vw)}#run.rot .rx{margin:8px}
 #run.rot .rb .pl{width:72px;height:72px;min-height:0;align-self:center;justify-self:center}#run.rot .rb .st b{font-size:38px}#run.rot .nb b{font-size:20px}#run.rot .sp{margin-top:10px}
 </style>
+<style>
+/* lateral: datos abajo */
+@media (orientation:landscape) and (max-height:600px){
+#run.on{grid-template-columns:auto minmax(0,1fr) auto;grid-template-rows:minmax(0,1fr) 66px}
+.rm{grid-column:1/4;grid-row:1;border-radius:0 0 26px 26px;padding-left:0}
+.rt{grid-column:1;grid-row:2;padding:0;align-items:center;background:transparent}
+.rx{width:42px;height:42px;min-height:42px;margin:0 10px}
+.rt .info{text-align:left;padding:0 6px 0 0}
+.rt .tt{font-size:20px}
+.rt .nm{font-size:11px;max-width:120px}
+.nb{grid-column:2;grid-row:2;height:auto;margin:10px 4px;border-radius:14px}
+.nb small{font-size:10px}
+.nb b{font-size:17px}
+.rb{grid-column:3;grid-row:2;display:flex;align-items:center;gap:14px;padding:0 12px 0 10px;background:transparent}
+.rb>:nth-child(1),.rb>:nth-child(3){grid-area:auto}
+.rb .st{display:flex;align-items:center;gap:6px;text-align:left}
+.rb .st small{font-size:9.5px;line-height:1.15}
+.rb .st b{font-size:28px;margin:0}
+.rb .pl{width:48px;height:48px;min-height:0;grid-area:auto;order:3;box-shadow:0 6px 16px rgba(140,255,60,.3)}
+.rb .pl svg{width:24px;height:24px}
+.dg{font-size:min(21vw,44vh)}
+.ph{font-size:20px}
+.sp{margin-top:8px}
+#run{padding-bottom:env(safe-area-inset-bottom)}
+}
+#run.rot.on{grid-template-columns:auto minmax(0,1fr) auto;grid-template-rows:minmax(0,1fr) 66px}
+#run.rot .rm{grid-column:1/4;grid-row:1;border-radius:0 0 26px 26px;padding-left:0}
+#run.rot .rt{grid-column:1;grid-row:2;padding:0;align-items:center;background:transparent}
+#run.rot .rx{width:42px;height:42px;min-height:42px;margin:0 10px}
+#run.rot .rt .info{text-align:left;padding:0 6px 0 0}
+#run.rot .rt .tt{font-size:20px}
+#run.rot .rt .nm{font-size:11px;max-width:120px}
+#run.rot .nb{grid-column:2;grid-row:2;height:auto;margin:10px 4px;border-radius:14px}
+#run.rot .nb small{font-size:10px}
+#run.rot .nb b{font-size:17px}
+#run.rot .rb{grid-column:3;grid-row:2;display:flex;align-items:center;gap:14px;padding:0 12px 0 10px;background:transparent}
+#run.rot .rb>:nth-child(1),#run.rot .rb>:nth-child(3){grid-area:auto}
+#run.rot .rb .st{display:flex;align-items:center;gap:6px;text-align:left}
+#run.rot .rb .st small{font-size:9.5px;line-height:1.15}
+#run.rot .rb .st b{font-size:28px;margin:0}
+#run.rot .rb .pl{width:48px;height:48px;min-height:0;grid-area:auto;order:3;box-shadow:0 6px 16px rgba(140,255,60,.3)}
+#run.rot .rb .pl svg{width:24px;height:24px}
+#run.rot .dg{font-size:min(21vh,44vw)}#run.rot .ph{font-size:20px}
+#run.rot .sp{margin-top:8px}
+</style>
 <script>
 {
 const $=s=>document.querySelector(s);
